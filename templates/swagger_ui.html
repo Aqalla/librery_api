@@ -1,0 +1,7 @@
+{% extends 'drf_spectacular/swagger_ui.html' %}
+
+{% block head %}
+{{ block.super }}
+{% load static %}
+<link rel="stylesheet" href="{% static 'swagger.css' %}">
+{% endblock %}

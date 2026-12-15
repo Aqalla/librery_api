@@ -1,0 +1,391 @@
+/* Тёплая тема для Swagger UI: кремовый фон, тёмный текст, терракотовые акценты */
+
+.swagger-ui {
+    --color: #3a2f28;
+    --border-color: #e5d5c0;
+    color: #3a2f28;
+    background: #faf3e7;
+}
+
+/* Верхняя панель */
+.swagger-ui .topbar {
+    background: #8f3f1f;
+    border-bottom: 1px solid #7a3419;
+}
+.swagger-ui .topbar .topbar-wrapper {
+    background: #8f3f1f;
+    color: #faf3e7;
+}
+.swagger-ui .topbar .topbar-wrapper .link,
+.swagger-ui .topbar .topbar-wrapper a,
+.swagger-ui .topbar .download-url-wrapper .select-label select,
+.swagger-ui .topbar .download-url-wrapper .download-url-button {
+    color: #faf3e7;
+}
+.swagger-ui .topbar .download-url-wrapper .select-label select {
+    background: #a34d27;
+    border-color: #a34d27;
+    color: #faf3e7;
+}
+.swagger-ui .topbar .download-url-wrapper .select-label:before {
+    color: #f0ddc8;
+}
+.swagger-ui .topbar .download-url-wrapper .download-url-button {
+    background: transparent;
+    border: 1px solid #f0ddc8;
+}
+.swagger-ui .topbar .download-url-wrapper .download-url-button:hover {
+    background: #a34d27;
+}
+.swagger-ui .topbar .link:hover,
+.swagger-ui .topbar a:hover {
+    color: #e8c9a8;
+}
+
+/* Общие элементы */
+.swagger-ui,
+.swagger-ui .wrapper,
+.swagger-ui section.models,
+.swagger-ui section.models h4,
+.swagger-ui .opblock .opblock-section-header,
+.swagger-ui .opblock .opblock-summary-description,
+.swagger-ui .opblock .opblock-summary-path,
+.swagger-ui .opblock .opblock-summary-path__deprecated,
+.swagger-ui .opblock .opblock-summary-operation-id,
+.swagger-ui .opblock-tag-section h4,
+.swagger-ui .opblock .opblock-summary {
+    color: #3a2f28;
+}
+
+.swagger-ui a {
+    color: #b4562f;
+}
+.swagger-ui a:hover {
+    color: #8f3f1f;
+}
+
+.swagger-ui .info .title,
+.swagger-ui .info .title small,
+.swagger-ui .info .description,
+.swagger-ui .info .description p,
+.swagger-ui .info .base-url,
+.swagger-ui .info .license a,
+.swagger-ui .info .version-stamp {
+    color: #3a2f28;
+}
+.swagger-ui .info .title {
+    color: #8f3f1f;
+}
+.swagger-ui .info .title small pre.version-stamp {
+    background: #f3e7d5;
+    color: #8f3f1f;
+    border: 1px solid #e5d5c0;
+}
+
+/* Кнопки */
+.swagger-ui .btn {
+    background: #b4562f;
+    border-color: #b4562f;
+    color: #fff;
+    box-shadow: none;
+    text-shadow: none;
+}
+.swagger-ui .btn:hover {
+    background: #8f3f1f;
+    border-color: #8f3f1f;
+}
+.swagger-ui .btn.authorize,
+.swagger-ui .btn.authorize svg,
+.swagger-ui .btn.authorize {
+    fill: #fff;
+}
+.swagger-ui .btn.cancel,
+.swagger-ui .btn.muted {
+    background: transparent;
+    border-color: #b4562f;
+    color: #b4562f;
+}
+.swagger-ui .btn.cancel:hover,
+.swagger-ui .btn.muted:hover {
+    background: #f3e7d5;
+    color: #8f3f1f;
+}
+
+/* Бейджи методов (GET/POST/...) — единый терракотовый стиль */
+.swagger-ui .opblock-summary-method,
+.swagger-ui .opblock-summary-method.opblock-summary-method {
+    background: #b4562f;
+    border-color: #b4562f;
+    color: #fff;
+}
+.swagger-ui .opblock.opblock-post .opblock-summary-method,
+.swagger-ui .opblock.opblock-put .opblock-summary-method,
+.swagger-ui .opblock.opblock-delete .opblock-summary-method,
+.swagger-ui .opblock.opblock-patch .opblock-summary-method {
+    background: #8f3f1f;
+    border-color: #8f3f1f;
+}
+
+/* Панели операций */
+.swagger-ui .opblock {
+    border-color: #e5d5c0;
+    box-shadow: 0 1px 2px rgba(58, 47, 40, 0.08);
+    border-radius: 6px;
+    margin-bottom: 10px;
+}
+.swagger-ui .opblock .opblock-summary {
+    border-color: #e5d5c0;
+}
+.swagger-ui .opblock.opblock-get {
+    background: #fdf6ea;
+    border-color: #e0c9ab;
+}
+.swagger-ui .opblock.opblock-post {
+    background: #f8eee0;
+    border-color: #e0c9ab;
+}
+.swagger-ui .opblock.opblock-put {
+    background: #f4e8d6;
+    border-color: #e0c9ab;
+}
+.swagger-ui .opblock.opblock-delete {
+    background: #fbe9e4;
+    border-color: #e5c4b8;
+}
+.swagger-ui .opblock.opblock-patch {
+    background: #f6ecdf;
+    border-color: #e0c9ab;
+}
+.swagger-ui .opblock-tag {
+    border-bottom: 1px solid #e5d5c0;
+    color: #8f3f1f;
+}
+.swagger-ui .opblock-tag:hover {
+    color: #b4562f;
+}
+
+/* Секции внутри операции */
+.swagger-ui .opblock .opblock-section-header {
+    background: #f3e7d5;
+    border-color: #e5d5c0;
+    color: #8f3f1f;
+}
+.swagger-ui .opblock .opblock-section-header:hover {
+    background: #ecd9bd;
+}
+.swagger-ui .opblock .opblock-section-header .opblock-title_small {
+    color: #8f3f1f;
+}
+
+/* Таблицы параметров и ответов */
+.swagger-ui table thead tr td,
+.swagger-ui table thead tr th {
+    color: #8f3f1f;
+    border-color: #e5d5c0;
+}
+.swagger-ui table tbody tr td {
+    border-color: #efe3d0;
+    color: #3a2f28;
+    vertical-align: top;
+}
+.swagger-ui table tbody tr:hover td {
+    background: #fdf6ea;
+}
+.swagger-ui .parameter__name,
+.swagger-ui .parameter__in,
+.swagger-ui .response-col_links {
+    color: #b4562f;
+}
+.swagger-ui .parameter__empty_value,
+.swagger-ui .prop-format {
+    color: #8a7a6d;
+}
+.swagger-ui .parameter__type {
+    color: #8a7a6d;
+}
+
+/* Поля ввода и выделение */
+.swagger-ui input[type=text],
+.swagger-ui input[type=password],
+.swagger-ui input[type=search],
+.swagger-ui input[type=url],
+.swagger-ui textarea,
+.swagger-ui select {
+    border: 1px solid #e5d5c0;
+    background: #fff;
+    color: #3a2f28;
+    border-radius: 6px;
+}
+.swagger-ui input:focus,
+.swagger-ui textarea:focus,
+.swagger-ui select:focus {
+    border-color: #b4562f;
+    box-shadow: 0 0 0 1px #b4562f;
+    outline: none;
+}
+.swagger-ui .parameters-col_description input[type=text],
+.swagger-ui .body-param,
+.swagger-ui .filter-container input {
+    background: #fff;
+}
+.swagger-ui .checkbox input[type=checkbox] + label::before {
+    border-color: #b4562f;
+}
+.swagger-ui .checkbox input[type=checkbox]:checked + label::before {
+    background: #b4562f;
+}
+
+/* Модели (схемы) */
+.swagger-ui section.models {
+    border: 1px solid #e5d5c0;
+    border-radius: 6px;
+    background: #fffaf0;
+}
+.swagger-ui section.models.is-open h4 {
+    border-bottom: 1px solid #e5d5c0;
+}
+.swagger-ui section.models h4 {
+    color: #8f3f1f;
+}
+.swagger-ui section.models h4 svg,
+.swagger-ui section.models .models-jump-to-path {
+    fill: #b4562f;
+    color: #b4562f;
+}
+.swagger-ui section.models .model-container {
+    background: #fff;
+    border-color: #e5d5c0;
+}
+.swagger-ui section.models .model-box {
+    background: #fff;
+}
+.swagger-ui section.models .model-title {
+    background: #f3e7d5;
+    color: #8f3f1f;
+    border-color: #e5d5c0;
+}
+.swagger-ui section.models .prop-type {
+    color: #8a7a6d;
+}
+
+/* Ответы */
+.swagger-ui .response-col_status {
+    color: #8f3f1f;
+}
+.swagger-ui .response-col_description {
+    color: #3a2f28;
+}
+.swagger-ui .response-col_description .response-undocumented {
+    color: #8a7a6d;
+}
+
+/* Кнопки Try it out / Execute в свёрнутом виде */
+.swagger-ui .opblock-control__action,
+.swagger-ui .try-out__btn,
+.swagger-ui .opblock .btn-group .btn {
+    border-color: #b4562f;
+    color: #b4562f;
+    background: transparent;
+}
+.swagger-ui .opblock-control__action:hover,
+.swagger-ui .try-out__btn:hover,
+.swagger-ui .opblock .btn-group .btn:hover {
+    background: #b4562f;
+    color: #fff;
+}
+
+/* Схема-хост и прочее */
+.swagger-ui .scheme-container {
+    background: #fff;
+    border: 1px solid #e5d5c0;
+    border-radius: 6px;
+}
+.swagger-ui .scheme-container .schemes > label select {
+    border-color: #e5d5c0;
+}
+.swagger-ui .scheme-container .schemes > button {
+    background: #b4562f;
+    border-color: #b4562f;
+    color: #fff;
+}
+.swagger-ui .scheme-container .schemes > button:hover {
+    background: #8f3f1f;
+}
+
+/* Ошибки и предупреждения */
+.swagger-ui .errors-wrapper .errors {
+    background: #fbe9e4;
+    border-color: #a33a2a;
+    color: #a33a2a;
+}
+.swagger-ui .errors-wrapper .errors h4 {
+    color: #a33a2a;
+}
+.swagger-ui .warning,
+.swagger-ui .info .description .error {
+    color: #a33a2a;
+}
+
+/* Примеры кода */
+.swagger-ui .example,
+.swagger-ui .example-microlight,
+.swagger-ui pre.example {
+    background: #fdf6ea;
+    border: 1px solid #e5d5c0;
+    border-radius: 6px;
+    color: #3a2f28;
+}
+.swagger-ui .microlight,
+.swagger-ui pre.microlight {
+    background: #fdf6ea;
+    color: #3a2f28;
+}
+.swagger-ui .highlight-code,
+.swagger-ui .token.comment,
+.swagger-ui .token.prolog,
+.swagger-ui .token.doctype,
+.swagger-ui .token.cdata {
+    color: #8a7a6d;
+}
+
+/* Футер / прочее */
+.swagger-ui .filter-container {
+    border-bottom: 1px solid #e5d5c0;
+}
+.swagger-ui .filter-container input {
+    background: #fff;
+}
+.swagger-ui .expand-methods,
+.swagger-ui .expand-operation {
+    color: #8a7a6d;
+}
+.swagger-ui .expand-methods:hover,
+.swagger-ui .expand-operation:hover,
+.swagger-ui .expand-operation:focus {
+    color: #b4562f;
+}
+.swagger-ui .loading-container .loading::after {
+    border-color: #b4562f transparent #b4562f transparent;
+}
+
+/* Скроллбары в тёплых тонах */
+.swagger-ui ::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+}
+.swagger-ui ::-webkit-scrollbar-thumb {
+    background: #d9c3a5;
+    border-radius: 6px;
+}
+.swagger-ui ::-webkit-scrollbar-thumb:hover {
+    background: #c4a67f;
+}
+.swagger-ui ::-webkit-scrollbar-track {
+    background: #f3e7d5;
+}
+
+@media (max-width: 768px) {
+    .swagger-ui .topbar {
+        padding: 0 12px;
+    }
+}
